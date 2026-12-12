@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.saltomisericordia.cortecafe",
+    "sha256_cert_fingerprints": ["88:BB:5C:73:16:0F:FD:CC:70:FE:30:D2:B1:1E:E0:69:27:97:81:04:88:EE:3E:0E:8A:DE:B0:C0:8C:AB:3B:A6"]
+  }
+}]
